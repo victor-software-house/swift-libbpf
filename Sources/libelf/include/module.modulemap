@@ -1,0 +1,5 @@
+module libelf {
+    header "libelf.h"
+    header "gelf.h"
+    export *
+}

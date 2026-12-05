@@ -1,0 +1,4 @@
+module libbpf {
+    header "libbpf_umbrella.h"
+    export *
+}

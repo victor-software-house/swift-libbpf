@@ -1,0 +1,13 @@
+[submodule "Sources/libbpf/libbpf"]
+	path = Sources/libbpf/libbpf
+	url = https://github.com/libbpf/libbpf.git
+	shallow = true
+[submodule "Sources/libelf/elfutils"]
+	path = Sources/libelf/elfutils
+	url = https://github.com/libbpf/elfutils-mirror.git
+	shallow = true
+[submodule "Sources/libbpf/kernel-headers"]
+	path = Sources/libbpf/kernel-headers
+	url = https://github.com/sabotage-linux/kernel-headers.git
+	shallow = true
+	ignore = dirty
