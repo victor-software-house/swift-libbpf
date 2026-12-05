@@ -1,11 +1,9 @@
-import Testing
-
-#if os(Linux)
 #if canImport(Glibc)
 import Glibc
 #elseif canImport(Musl)
 import Musl
 #endif
+import Testing
 import libbpf
 
 @Test func versionMatchesUpstreamRelease() {
@@ -28,4 +26,3 @@ import libbpf
     opts.sz = MemoryLayout<bpf_object_open_opts>.size
     #expect(opts.sz > 0)
 }
-#endif

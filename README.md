@@ -16,6 +16,9 @@ On the Static Linux SDK, the wrappers fall back to `kernel-headers` for `x86_64`
 
 ## Use
 
+This package targets Linux only.
+Cross-platform packages must guard the target dependency with `condition: .when(platforms: [.linux])` so non-Linux builds do not compile `libelf` or `libbpf`.
+
 ```swift
 dependencies: [
     .package(url: "https://github.com/victor-software-house/swift-libbpf.git", exact: "0.0.1"),

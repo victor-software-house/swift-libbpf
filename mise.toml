@@ -37,5 +37,5 @@ run = "swift scripts/sources.swift"
 description = "Fail when Package.swift or generated shims differ from the pinned submodules"
 run = [
   "swift scripts/sources.swift",
-  "git diff --exit-code -- Package.swift Sources/libbpf/shim Sources/libbpf/include",
+  'test -z "$(git status --porcelain --untracked-files=all -- Package.swift Sources/libbpf/shim Sources/libbpf/include)"',
 ]

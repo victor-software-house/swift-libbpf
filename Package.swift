@@ -150,6 +150,8 @@ let libbpfSources: [String] = [
 ]
 // END sources
 
+// Linux-only package: compiles upstream elfutils libelf and libbpf C sources directly with Clang.
+// Cross-platform consumers must guard the target dependency with `condition: .when(platforms: [.linux])`.
 let package = Package(
     name: "swift-libbpf",
     products: [

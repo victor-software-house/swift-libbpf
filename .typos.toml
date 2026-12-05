@@ -5,4 +5,9 @@
 extend-ignore-re = ["\\[`[0-9a-f]{7,40}`\\]"]
 
 [files]
-extend-exclude = ["*.lock"]
+extend-exclude = [
+  "*.lock",
+  "Sources/libbpf/libbpf/**",
+  "Sources/libbpf/kernel-headers/**",
+  "Sources/libelf/elfutils/**",
+]
